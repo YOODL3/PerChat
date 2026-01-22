@@ -1,0 +1,5 @@
+{
+  "name": "TextOnly Gemini Client",
+  "description": "A minimalist, dark-themed, text-only chat interface for Gemini with note-taking and conversation export capabilities.",
+  "requestFramePermissions": []
+}
